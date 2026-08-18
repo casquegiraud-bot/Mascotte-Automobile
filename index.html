@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mascottes Automobiles</title><link rel="stylesheet" href="styles.css"></head><body>
+<section id="login" class="login"><div class="loginbox"><b class="logo">MA</b><h1>Mascottes Automobiles</h1><p>Collection, documentation et catalogue</p><form id="form"><label>Mot de passe</label><input id="pass" type="password" required autofocus><button>Entrer</button><p id="err" hidden>Mot de passe incorrect.</p></form></div></section>
+<div id="site" hidden>
+<main class="shell">
+<aside>
+<h1>Mascottes<br>Automobiles</h1>
+<label>Rechercher</label><input id="search" type="search" placeholder="Chien, Citroën, Giraud-Rivière...">
+<h3>Collection</h3><button id="all" class="cat active">Toutes les fiches</button><div id="cats"></div>
+<h3>Documentation</h3><div id="rubriques"></div>
+<button id="quit" class="quit">Quitter</button>
+</aside>
+<section id="content">
+<header class="contenthead"><div><div id="eyebrow" class="eyebrow">COLLECTION</div><h2 id="ctitle">Toutes les fiches</h2><p id="count"></p></div><button id="back" class="back" hidden>← Retour à la collection</button></header>
+<div id="cards" class="cards"></div>
+<div id="docs" class="docs" hidden></div>
+<nav id="pager"><button id="prev">← Précédent</button><span id="page"></span><button id="next">Suivant →</button></nav>
+</section>
+</main>
+<dialog id="detail"><button id="close">×</button><div id="detailbody"></div></dialog>
+<script src="data/donnees.js"></script><script src="app.js"></script>
+</div></body></html>

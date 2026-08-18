@@ -1,0 +1,7 @@
+MASCOTTES AUTOMOBILES V3
+
+Mot de passe actuel : mascottes2026
+
+À chaque mise à jour, relance le générateur. Le dossier MASCOTTES_AUTOMOBILES_V3 est entièrement recréé. Teste index.html puis remplace le contenu de GitHub par le contenu de ce dossier.
+
+Note : interface et catégories connues en français. Les descriptions historiques anglaises sont conservées pour éviter des traductions automatiques erronées ; leur traduction complète sera une étape séparée.
